@@ -7,7 +7,6 @@ An opinionated Terraform module that can be used to create and manage a GKE clus
 This module depends on the following external tools:
 - [gcloud](https://cloud.google.com/sdk/gcloud)
 
-
 ## License
 
 Copyright 2022 Isovalent, Inc.
